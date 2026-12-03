@@ -5,4 +5,4 @@ Software engineer at COMODIF working on vehicle telematics: Go and Java/Spring B
 Most of my work lives in private company repositories.
 
 - Side project: [DHY Tercihim](https://dhytercihim.com), a Flutter app with a Rust simulation core and a Go backend
-- [LinkedIn](https://www.linkedin.com/in/halil-ibrahim-bilaloglu-3a912625a)
+- [LinkedIn](https://www.linkedin.com/in/halil-ibrahim-bilaloglu/)
